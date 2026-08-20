@@ -1,0 +1,16 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Production Builds
+dist
+build
+
+# Database
+*.sqlite
+*.sqlite-journal
+
+# Logs & Environment
+*.log
+.env
+.DS_Store
