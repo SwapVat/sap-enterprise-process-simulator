@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Plus, Edit2, Trash2, X, AlertCircle } from 'lucide-react';
 import { TableSearchFilter } from './TableSearchFilter';
-
-const API_BASE = 'http://localhost:5001/api';
+import { API_BASE } from '../config/apiConfig';
 
 export const MasterData = ({ refreshStats }) => {
   const [activeSubTab, setActiveSubTab] = useState('vendors');

@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { BarChart3, PieChart, TrendingUp, DollarSign } from 'lucide-react';
-
-const API_BASE = 'http://localhost:5001/api';
+import { API_BASE } from '../config/apiConfig';
 
 export const AnalyticsHub = () => {
   const [dashboardData, setDashboardData] = useState(null);

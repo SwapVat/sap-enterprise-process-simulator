@@ -15,6 +15,7 @@ import { AuditLog } from './components/AuditLog';
 import { UserManagement } from './components/UserManagement';
 import { SystemSettings } from './components/SystemSettings';
 import { HelpDocs } from './components/HelpDocs';
+import { API_BASE } from './config/apiConfig';
 import './App.css';
 
 function App() {
@@ -35,7 +36,7 @@ function App() {
   const fetchStats = async () => {
     setStatsLoading(true);
     try {
-      const res = await fetch('http://localhost:5001/api/stats');
+      const res = await fetch(`${API_BASE}/stats`);
       const data = await res.json();
       setStats(data);
     } catch (err) {
@@ -46,7 +47,7 @@ function App() {
   };
 
   const handleResetDemoData = async () => {
-    const res = await fetch('http://localhost:5001/api/demo/reset', { method: 'POST' });
+    const res = await fetch(`${API_BASE}/demo/reset`, { method: 'POST' });
     const result = await res.json();
     if (!res.ok) throw new Error(result.error || 'Failed to reset demo data');
     alert('Demo data successfully reset! Clean master records and sample transactions re-seeded.');

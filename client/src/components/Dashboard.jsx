@@ -15,8 +15,7 @@ import {
   CheckCircle2
 } from 'lucide-react';
 import { formatDocNumber } from '../utils/formatters';
-
-const API_BASE = 'http://localhost:5001/api';
+import { API_BASE } from '../config/apiConfig';
 
 export const Dashboard = ({ stats, loading, setActiveTab }) => {
   const [dashboardData, setDashboardData] = useState(null);

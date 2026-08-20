@@ -13,8 +13,7 @@ import {
 import { formatDocNumber } from '../utils/formatters';
 import { exportToCSV } from '../utils/csvExport';
 import { TableSearchFilter } from './TableSearchFilter';
-
-const API_BASE = 'http://localhost:5001/api';
+import { API_BASE } from '../config/apiConfig';
 const sampleUsers = ['Aditi Sharma', 'Rohan Mehta', 'Priya Nair'];
 
 export const Sales = ({ currentUser }) => {

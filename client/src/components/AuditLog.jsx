@@ -2,8 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { History, Filter, Search } from 'lucide-react';
 import { formatDocNumber, getDocPrefix } from '../utils/formatters';
 import { TableSearchFilter } from './TableSearchFilter';
-
-const API_BASE = 'http://localhost:5001/api';
+import { API_BASE } from '../config/apiConfig';
 
 export const AuditLog = () => {
   const [activities, setActivities] = useState([]);

@@ -11,8 +11,7 @@ import {
 import { formatDocNumber, getDocPrefix } from '../utils/formatters';
 import { exportToCSV } from '../utils/csvExport';
 import { TableSearchFilter } from './TableSearchFilter';
-
-const API_BASE = 'http://localhost:5001/api';
+import { API_BASE } from '../config/apiConfig';
 
 export const Finance = ({ setActiveTab }) => {
   const [activeSubTab, setActiveSubTab] = useState('gl');
